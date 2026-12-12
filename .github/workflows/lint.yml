@@ -22,7 +22,7 @@ jobs:
 
   ansible-lint:
     name: Lint ansible code
-    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ansible-lint.yaml@15bb803fd72658fda50120f8a566d5594061e6ee # v1.2.0
+    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ansible-lint.yaml@1ff2f0c7cb27d361f61cdaf4e2b9eec78140d8b0 # v1.4.4
     with:
       runs-on: ghr-install-configure-vault-in-cluster
       environment-name: k8s
